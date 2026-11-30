@@ -1,0 +1,18 @@
+{
+  "features": [
+    {
+      "id": "example_feature",
+      "priority": 1,
+      "area": "core",
+      "title": "示例功能",
+      "user_visible_behavior": "用户可以完成示例操作",
+      "status": "not_started",
+      "verification": [
+        "执行测试",
+        "人工验证"
+      ],
+      "evidence": [],
+      "notes": "替换为真实项目功能"
+    }
+  ]
+}
